@@ -22,6 +22,7 @@ import HealthStatusModal from '../components/HealthStatusModal';
 import MobileBottomNav from '../components/MobileBottomNav';
 import EmptyState from '../components/EmptyState';
 import { getPastelSlotTheme } from '../utils/themeUtils';
+import chameleonBg from '../assets/chameleon-bg.png';
 import {
   Plus,
   KeyRound,
@@ -351,7 +352,7 @@ function Dashboard() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#E8EBF0] p-0 sm:p-4 md:p-8 flex items-center justify-center text-slate-800 antialiased selection:bg-blue-100 selection:text-blue-900">
+    <div className="min-h-screen w-full bg-[#F9FAFC] text-slate-800 antialiased selection:bg-blue-100 selection:text-blue-900">
       {/* Toast Notification */}
       {toastMessage && (
         <div className="fixed top-6 right-6 z-50 bg-[#192841] text-white px-4 py-2.5 rounded-xl shadow-lg text-xs flex items-center gap-2 animate-in fade-in slide-in-from-top-2 font-semibold">
@@ -375,8 +376,8 @@ function Dashboard() {
         onOpenHealth={() => setHealthModalOpen(true)}
       />
 
-      {/* Exact Stitch Rounded Desktop Shell */}
-      <div className="w-full max-w-[1240px] bg-white sm:rounded-[28px] shadow-2xl shadow-slate-300/60 overflow-hidden flex flex-col md:flex-row border border-slate-100 min-h-[760px]">
+      {/* Full-Screen App Shell */}
+      <div className="w-full min-h-screen bg-white flex flex-col md:flex-row">
         {/* Left Sidebar (exact MINO proportions) */}
         <aside className="hidden md:flex md:w-[220px] lg:w-[240px] bg-white flex-col justify-between p-6 border-r border-slate-100 shrink-0">
           <div className="space-y-7">
@@ -511,9 +512,21 @@ function Dashboard() {
         </aside>
 
         {/* Main Content Area */}
-        <main className="flex-1 bg-[#F9FAFC] flex flex-col p-6 lg:p-9 pb-24 md:pb-9 overflow-y-auto">
+        <main className="relative flex-1 bg-[#F9FAFC] flex flex-col p-6 lg:p-9 pb-24 md:pb-9 overflow-y-auto">
+          {/* Chameleon Background Watermark */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none select-none fixed inset-0 md:left-[220px] lg:left-[240px] flex items-center justify-center z-0 overflow-hidden"
+          >
+            <img
+              src={chameleonBg}
+              alt=""
+              className="w-72 sm:w-96 lg:w-[440px] object-contain opacity-[0.08] mix-blend-multiply"
+            />
+          </div>
+
           {/* Top Bar */}
-          <header className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6">
+          <header className="relative z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6">
             <div className="flex items-center gap-3">
               <button
                 type="button"
@@ -629,7 +642,7 @@ function Dashboard() {
           </header>
 
           {/* Actionable Banners */}
-          <div className="space-y-3">
+          <div className="relative z-10 space-y-3">
             {teacherInvitations.length > 0 && (
               <div className="rounded-2xl bg-[#D8ECFC]/80 border border-[#7BB8EC]/60 p-4 flex flex-col gap-3">
                 <div className="flex items-center justify-between gap-2">
@@ -743,7 +756,7 @@ function Dashboard() {
           </div>
 
           {/* Content Sections Container */}
-          <div className="space-y-8 mt-2">
+          <div className="relative z-10 space-y-8 mt-2">
             {/* Section 1: Recent Folders -> Recent Classrooms */}
             <section aria-labelledby="recent-folders-heading">
               <h2
