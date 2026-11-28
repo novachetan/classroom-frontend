@@ -10,6 +10,10 @@ export const THEMES = [
     chipBg: 'bg-emerald-50 border-emerald-200/70',
     chipText: 'text-emerald-900',
     accentColor: '#10b981',
+    pastelFolderBg: 'bg-[#D8ECFC]',
+    pastelNoteBg: 'bg-[#94C9F5]',
+    pastelIconBg: 'bg-[#7A9EF0]',
+    pastelBadgeBg: 'bg-white/75 text-[#192841]',
     svg: (
       <svg className="h-full w-auto text-emerald-300" fill="none" viewBox="0 0 180 140">
         {/* Terminal frame & prompt */}
@@ -40,6 +44,10 @@ export const THEMES = [
     chipBg: 'bg-indigo-50 border-indigo-200/70',
     chipText: 'text-indigo-900',
     accentColor: '#6366f1',
+    pastelFolderBg: 'bg-[#FEF8D3]',
+    pastelNoteBg: 'bg-[#ECE899]',
+    pastelIconBg: 'bg-[#C8C468]',
+    pastelBadgeBg: 'bg-white/75 text-[#192841]',
     svg: (
       <svg className="h-full w-auto text-indigo-300" fill="none" viewBox="0 0 180 140">
         {/* Coordinate grid */}
@@ -66,6 +74,10 @@ export const THEMES = [
     chipBg: 'bg-teal-50 border-teal-200/70',
     chipText: 'text-teal-900',
     accentColor: '#14b8a6',
+    pastelFolderBg: 'bg-[#DCF5EA]',
+    pastelNoteBg: 'bg-[#AEE5CC]',
+    pastelIconBg: 'bg-[#56AC85]',
+    pastelBadgeBg: 'bg-white/75 text-[#192841]',
     svg: (
       <svg className="h-full w-auto text-teal-300" fill="none" viewBox="0 0 180 140">
         {/* Hexagonal molecular lattice */}
@@ -91,6 +103,10 @@ export const THEMES = [
     chipBg: 'bg-purple-50 border-purple-200/70',
     chipText: 'text-purple-900',
     accentColor: '#a855f7',
+    pastelFolderBg: 'bg-[#EAE4FC]',
+    pastelNoteBg: 'bg-[#CFC2FA]',
+    pastelIconBg: 'bg-[#8F7AE8]',
+    pastelBadgeBg: 'bg-white/75 text-[#192841]',
     svg: (
       <svg className="h-full w-auto text-purple-300" fill="none" viewBox="0 0 180 140">
         {/* Open book folio */}
@@ -117,6 +133,10 @@ export const THEMES = [
     chipBg: 'bg-amber-50 border-amber-200/70',
     chipText: 'text-amber-900',
     accentColor: '#f59e0b',
+    pastelFolderBg: 'bg-[#FEF0D5]',
+    pastelNoteBg: 'bg-[#F8D99B]',
+    pastelIconBg: 'bg-[#D69B3A]',
+    pastelBadgeBg: 'bg-white/75 text-[#192841]',
     svg: (
       <svg className="h-full w-auto text-amber-300" fill="none" viewBox="0 0 180 140">
         {/* Classical Parthenon / Column façade */}
@@ -143,6 +163,10 @@ export const THEMES = [
     chipBg: 'bg-rose-50 border-rose-200/70',
     chipText: 'text-rose-900',
     accentColor: '#f43f5e',
+    pastelFolderBg: 'bg-[#FBD4D3]',
+    pastelNoteBg: 'bg-[#F7BCBE]',
+    pastelIconBg: 'bg-[#CE836B]',
+    pastelBadgeBg: 'bg-white/75 text-[#192841]',
     svg: (
       <svg className="h-full w-auto text-rose-300" fill="none" viewBox="0 0 180 140">
         {/* Fluid Bézier curve & control handles */}
