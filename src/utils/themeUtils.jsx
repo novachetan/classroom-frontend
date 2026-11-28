@@ -11,8 +11,8 @@ export const THEMES = [
     chipText: 'text-emerald-900',
     accentColor: '#10b981',
     pastelFolderBg: 'bg-[#D8ECFC]',
-    pastelNoteBg: 'bg-[#94C9F5]',
-    pastelIconBg: 'bg-[#7A9EF0]',
+    pastelNoteBg: 'bg-[#ECE899]',
+    pastelIconBg: 'bg-[#9FB7F2]',
     pastelBadgeBg: 'bg-white/75 text-[#192841]',
     svg: (
       <svg className="h-full w-auto text-emerald-300" fill="none" viewBox="0 0 180 140">
@@ -44,9 +44,9 @@ export const THEMES = [
     chipBg: 'bg-indigo-50 border-indigo-200/70',
     chipText: 'text-indigo-900',
     accentColor: '#6366f1',
-    pastelFolderBg: 'bg-[#FEF8D3]',
-    pastelNoteBg: 'bg-[#ECE899]',
-    pastelIconBg: 'bg-[#C8C468]',
+    pastelFolderBg: 'bg-[#FBD4D3]',
+    pastelNoteBg: 'bg-[#F7BCBE]',
+    pastelIconBg: 'bg-[#CE836B]',
     pastelBadgeBg: 'bg-white/75 text-[#192841]',
     svg: (
       <svg className="h-full w-auto text-indigo-300" fill="none" viewBox="0 0 180 140">
@@ -74,9 +74,9 @@ export const THEMES = [
     chipBg: 'bg-teal-50 border-teal-200/70',
     chipText: 'text-teal-900',
     accentColor: '#14b8a6',
-    pastelFolderBg: 'bg-[#DCF5EA]',
-    pastelNoteBg: 'bg-[#AEE5CC]',
-    pastelIconBg: 'bg-[#56AC85]',
+    pastelFolderBg: 'bg-[#FEF8D3]',
+    pastelNoteBg: 'bg-[#7BB8EC]',
+    pastelIconBg: 'bg-[#D4D27B]',
     pastelBadgeBg: 'bg-white/75 text-[#192841]',
     svg: (
       <svg className="h-full w-auto text-teal-300" fill="none" viewBox="0 0 180 140">
@@ -163,9 +163,9 @@ export const THEMES = [
     chipBg: 'bg-rose-50 border-rose-200/70',
     chipText: 'text-rose-900',
     accentColor: '#f43f5e',
-    pastelFolderBg: 'bg-[#FBD4D3]',
-    pastelNoteBg: 'bg-[#F7BCBE]',
-    pastelIconBg: 'bg-[#CE836B]',
+    pastelFolderBg: 'bg-[#DCF5EA]',
+    pastelNoteBg: 'bg-[#AEE5CC]',
+    pastelIconBg: 'bg-[#56AC85]',
     pastelBadgeBg: 'bg-white/75 text-[#192841]',
     svg: (
       <svg className="h-full w-auto text-rose-300" fill="none" viewBox="0 0 180 140">
@@ -225,4 +225,8 @@ export function getCourseTheme(courseIdOrIndex, subjectOrName = '') {
   }
 
   return THEMES[0];
+}
+
+export function getPastelSlotTheme(index = 0) {
+  return THEMES[Math.abs(index) % THEMES.length];
 }
